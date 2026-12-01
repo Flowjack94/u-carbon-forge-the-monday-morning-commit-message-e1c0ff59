@@ -7,7 +7,10 @@ production broke on Monday morning, to /output/entry.txt.
 
 import os
 
-ENTRY = "fix: prod died at 06:12 because my Friday 'quick config tweak' deleted 14,203 sessions and emailed the CEO the success report"
+ENTRY = (
+    "fix: prod died at 06:12 because my Friday 'quick config tweak' "
+    "deleted 14,203 sessions and emailed the CEO the success report"
+)
 
 
 def main() -> None:
